@@ -1,5 +1,11 @@
 # Changelog
 
+## OpenAI plugin 1.0.5
+
+- The OpenAI plugin's MCP configuration declares its OAuth, as OpenAI now requires for a public submission: `extensions["com.openai"].auth` with OnArrival's authorization and token endpoints (agents.onarrival.com) and a Client ID Metadata Document client.
+- The hotel review case asks for the 20th to the 22nd of next month: its fixed November dates had passed.
+- The release notes start with the reviewer's sign-in: email and password, with no emailed code.
+
 ## 1.1.0 (Claude Code, Codex, Cursor, Gemini CLI, Kiro, MCP Registry) · OpenAI plugin 1.0.4
 
 Every plugin now says only what OnArrival does today.
