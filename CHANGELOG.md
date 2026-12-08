@@ -1,5 +1,10 @@
 # Changelog
 
+## Claude plugin 1.1.1
+
+- No script file in the repository, which is the Claude plugin's folder too: the plugin directory refused 1.1.0 with "Files outside the allowed list accepted only from Verified organizations" and "Plugin couldn't be read completely". 1.1.0 added `scripts/check.sh`, a shell script with variables and `python3` calls, which the directory's validator can't follow and holds for review; 1.0.1 had no script. The `check` workflow now runs the same two checks inline.
+- The plugin itself is 1.1.0's: the same skills, manifests and MCP connection.
+
 ## OpenAI plugin 1.0.5
 
 - The OpenAI plugin's MCP configuration declares its OAuth, as OpenAI now requires for a public submission: `extensions["com.openai"].auth` with OnArrival's authorization and token endpoints (agents.onarrival.com) and a Client ID Metadata Document client.

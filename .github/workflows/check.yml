@@ -5,10 +5,20 @@ on:
   push:
     branches: [main]
 
+# The checks inline: no script file in the repository, which is the Claude plugin's folder too (the plugin directory
+# holds a script it can't follow for review, and refused 1.1.0 for it).
 jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
       - uses: actions/checkout@v4
-      - run: ./scripts/check.sh
+      - name: The Kiro power's skills are the root skills/, byte for byte
+        run: diff -r skills powers/onarrival/skills
+      - name: Every manifest is valid JSON
+        run: |
+          for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json .codex-plugin/plugin.json .codex-plugin/mcp.json \
+            .cursor-plugin/plugin.json .agents/plugins/marketplace.json gemini-extension.json powers/onarrival/plugin.json \
+            powers/onarrival/mcp.json openai/.codex-plugin/plugin.json openai/.mcp.json server.json .mcp.json mcp.json; do
+            python3 -c 'import json, sys; json.load(open(sys.argv[1]))' "$f" || { echo "$f is not valid JSON" >&2; exit 1; }
+          done
