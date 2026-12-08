@@ -375,7 +375,6 @@ Revoke its connection at [agents.onarrival.com](https://agents.onarrival.com). I
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension |
 | `.cursor-plugin/`, `mcp.json` | Cursor plugin |
 | `powers/onarrival/` | Kiro power (its `skills/` is a copy of the root `skills/`) |
-| `.github/workflows/check.yml` | Fails if the Kiro power's skills differ from `skills/` or a manifest isn't valid JSON; runs on every pull request |
 | `server.json` | Entry for the official MCP Registry |
 
 Built on open standards: the [Model Context Protocol](https://modelcontextprotocol.io), [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) and [Agent Skills](https://agentskills.io).

@@ -2,7 +2,10 @@
 
 ## Claude plugin 1.1.1
 
-- The plugin directory refused 1.1.0 with "Files outside the allowed list accepted only from Verified organizations" and "Plugin couldn't be read completely", and says no more. The repository is the Claude plugin's folder too. Against 1.0.1 (published), 1.1.0 added two kinds of file: a second shell script, `scripts/check.sh` (`openai/build.sh` was already in 1.0.1), and the `check` workflow that runs it, a `.yml` file. 1.1.1 removes `scripts/check.sh`, and the workflow runs the same two checks inline.
+- The plugin directory refused 1.1.0 with "Files outside the allowed list accepted only from Verified organizations" and "Plugin couldn't be read completely", without naming a file. This repository is the Claude plugin's folder: its marketplace lists the plugin with source `./`.
+- Against 1.0.1, which is published, 1.1.0 added three files: a second shell script, `scripts/check.sh` (`openai/build.sh` was already in 1.0.1); the GitHub workflow that ran it, `.github/workflows/check.yml`, the repository's only YAML file; and this changelog.
+- 1.1.1 removes the script and the workflow, so its kinds of file are 1.0.1's again: JSON, Markdown, PNG images, the license and one shell script, `openai/build.sh`, unchanged. Whether either caused the refusal isn't known until the directory scans this version.
+- The two checks they ran (the Kiro power's skills equal `skills/`; every manifest is valid JSON) now run in OnArrival's own release tooling, outside this repository.
 - The plugin itself is 1.1.0's: the same skills, manifests and MCP connection.
 
 ## OpenAI plugin 1.0.5
