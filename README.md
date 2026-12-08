@@ -1,8 +1,4 @@
 <!-- OnArrival Travel for Claude, plugin 1.1.1. This branch is generated from main by OnArrival's release tooling: change main, not this branch. -->
-<p align="center">
-  <a href="https://www.onarrival.com/send-your-agent"><img src="assets/hero.png" alt="Send your agent: your AI agent finds and holds the flight or hotel, and you pay with one tap" width="100%"></a>
-</p>
-
 <h1 align="center">OnArrival Travel for Claude</h1>
 
 <p align="center">
