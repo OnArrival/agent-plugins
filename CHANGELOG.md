@@ -1,5 +1,9 @@
 # Changelog
 
+## Claude plugin 1.1.2
+
+- A new version number for Claude's plugin directory, with no change to the plugin: 1.1.1 is also the number of the scan the directory refused (836b0ce), and its approved build from the `claude` branch couldn't be published under it.
+
 ## Claude plugin 1.1.1
 
 - The plugin directory refused 1.1.0 with "Files outside the allowed list accepted only from Verified organizations" and "Plugin couldn't be read completely", without naming a file. This repository is the Claude plugin's folder: its marketplace lists the plugin with source `./`.
