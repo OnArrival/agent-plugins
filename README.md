@@ -1,19 +1,13 @@
+<!-- OnArrival Travel for Claude, plugin 1.1.1. This branch is generated from main by OnArrival's release tooling: change main, not this branch. -->
 <p align="center">
   <a href="https://www.onarrival.com/send-your-agent"><img src="assets/hero.png" alt="Send your agent: your AI agent finds and holds the flight or hotel, and you pay with one tap" width="100%"></a>
 </p>
 
-<h1 align="center">OnArrival for your AI agent</h1>
+<h1 align="center">OnArrival Travel for Claude</h1>
 
 <p align="center">
-  <strong>Book flights and hotels with your AI agent: Claude, ChatGPT, Cursor or any MCP client.</strong><br>
-  Your agent searches live fares, compares options and holds the booking on your OnArrival account. You pay with one link.
-</p>
-
-<p align="center">
-  <a href="https://modelcontextprotocol.io"><img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-streamable%20HTTP-6B4BFF?style=flat-square"></a>
-  <a href="https://github.com/modelcontextprotocol/ext-apps"><img alt="MCP Apps" src="https://img.shields.io/badge/MCP%20Apps-interactive%20cards-FF3D8B?style=flat-square"></a>
-  <a href="https://agentskills.io"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent%20Skills-flights%20%2B%20hotels-FF6A2B?style=flat-square"></a>
-  <a href="https://agents.onarrival.com"><img alt="Open sign-up" src="https://img.shields.io/badge/sign--up-open-FFD23F?style=flat-square"></a>
+  <strong>Book flights and hotels with Claude.</strong><br>
+  Claude searches live fares, compares options and holds the booking on your OnArrival account. You pay with one link.
 </p>
 
 <p align="center">
@@ -26,7 +20,7 @@
 </p>
 
 > [!NOTE]
-> **Sign up free at [agents.onarrival.com](https://agents.onarrival.com)**, then connect your agents. In ChatGPT and Claude you can also just add the OnArrival app and sign in when asked.
+> **Sign up free at [agents.onarrival.com](https://agents.onarrival.com)**, or just add OnArrival in Claude and sign in when asked.
 
 ## Just ask
 
@@ -48,7 +42,7 @@
 
 > *"It's a work trip: show me corporate fares."*
 
-Your agent does the searching and the forms. You stay in control of the money: **nothing is booked until you pay**.
+Claude does the searching and the forms. You stay in control of the money: **nothing is booked until you pay**.
 
 | | Flights | Hotels |
 | --- | --- | --- |
@@ -58,7 +52,7 @@ Your agent does the searching and the forms. You stay in control of the money: *
 | **Pay** | One payment link, paid on OnArrival's secure payment page | Same |
 | **After** | PNR and e-ticket | The hotel's confirmation |
 | **Trip plans** | Flights and a hotel together, with the total and the dates checked to fit | |
-| **Cancel** | Ask your agent to cancel: it shows the refund first, and cancels only after you say yes | |
+| **Cancel** | Ask Claude to cancel: it shows the refund first, and cancels only after you say yes | |
 | **Price alerts** | Watch a route and date, and hear on WhatsApp when the fare drops | |
 | **Corporate fares** | For work trips within India | |
 
@@ -68,28 +62,28 @@ Your agent does the searching and the forms. You stay in control of the money: *
 sequenceDiagram
     autonumber
     actor You
-    participant Agent as Your agent
+    participant Claude
     participant OA as OnArrival
-    You->>Agent: "Morning flight BLR → DEL, 12 Oct, 2 adults"
-    Agent->>OA: Search live fares
-    OA-->>Agent: Options
-    Agent-->>You: The best matches
-    You->>Agent: "The 7:00 IndiGo"
-    Agent->>OA: Hold the fare, add travellers
-    OA-->>Agent: Payment link
-    Agent-->>You: Pay ₹10,468 (link and QR code)
+    You->>Claude: "Morning flight BLR → DEL, 12 Oct, 2 adults"
+    Claude->>OA: Search live fares
+    OA-->>Claude: Options
+    Claude-->>You: The best matches
+    You->>Claude: "The 7:00 IndiGo"
+    Claude->>OA: Hold the fare, add travellers
+    OA-->>Claude: Payment link
+    Claude-->>You: Pay ₹10,468 (link and QR code)
     You->>OA: Pay on OnArrival's secure payment page
     OA-->>You: Confirmed, with PNR and e-ticket
 ```
 
-1. **Your agent searches** OnArrival's live inventory and shows you the best options.
-2. **You choose.** Your agent holds the fare and adds travellers from your saved profiles, asking before it creates anyone new.
-3. **You get one payment link.** It also goes to your email. You pay on OnArrival's secure payment page; your agent never pays or sees card details.
-4. **It's confirmed.** Your agent follows the booking to confirmation and hands you the PNR and e-ticket, or the hotel's confirmation.
+1. **Claude searches** OnArrival's live inventory and shows you the best options.
+2. **You choose.** Claude holds the fare and adds travellers from your saved profiles, asking before it creates anyone new.
+3. **You get one payment link.** It also goes to your email. You pay on OnArrival's secure payment page; Claude never pays or sees card details.
+4. **It's confirmed.** Claude follows the booking to confirmation and hands you the PNR and e-ticket, or the hotel's confirmation.
 
 ## Interactive cards
 
-In apps that render [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) (**Claude and ChatGPT**), results appear as native-looking cards right in the conversation. They follow each app's own light and dark theme. Everywhere else, your agent gets the same information as text.
+In Claude's apps, results appear as native-looking cards right in the conversation ([MCP Apps](https://github.com/modelcontextprotocol/ext-apps)), in Claude's own light and dark theme. In Claude Code, Claude gets the same information as text.
 
 <table>
   <tr>
@@ -112,30 +106,11 @@ In apps that render [MCP Apps](https://github.com/modelcontextprotocol/ext-apps)
 
 ## Install
 
-**1. Get your connection key (only for agents that don't sign in).** Claude Code, Claude and ChatGPT ask you to sign in to OnArrival the first time you use them, so they need no key. For the others, sign in at [agents.onarrival.com](https://agents.onarrival.com) and create a connection for your agent. Its MCP URL looks like `https://mcp.onarrival.com/u/oa_agt_…/mcp`, and the `oa_agt_…` part is your **connection key**. For command-line agents, put the key in your shell profile:
+**Claude (web and desktop).** Add OnArrival in Claude and sign in to OnArrival when asked. No key is needed.
 
-```bash
-export ONARRIVAL_CONNECTION=oa_agt_…
-```
+Or use a custom connector with your personal MCP URL: sign in at [agents.onarrival.com](https://agents.onarrival.com) and create a connection for Claude. In Claude, open **Customize → Connectors → Add custom connector**, name it **OnArrival**, paste your personal MCP URL (`https://mcp.onarrival.com/u/oa_agt_…/mcp`) and choose no sign-in. Then turn the connector on in a chat. Results show as interactive cards.
 
-**2. Add OnArrival to your agent.**
-
-| Agent | Install |
-| --- | --- |
-| **Claude Code** | `/plugin marketplace add OnArrival/agent-plugins` then `/plugin install onarrival@onarrival` |
-| **Codex** | `codex plugin marketplace add OnArrival/agent-plugins` then `codex plugin add onarrival@onarrival` |
-| **Gemini CLI** | `gemini extensions install https://github.com/OnArrival/agent-plugins` |
-| **GitHub Copilot CLI** | `copilot plugin marketplace add OnArrival/agent-plugins` then `copilot plugin install onarrival@onarrival` |
-| **Hermes** | `hermes mcp add onarrival --url https://mcp.onarrival.com/mcp --auth header` |
-| **Claude** (web, desktop) | Custom connector with your personal MCP URL. [Steps](#claude-web-and-desktop) |
-| **ChatGPT** | Developer-mode plugin with your personal MCP URL. [Steps](#chatgpt) |
-| **Grok · Cursor · VS Code · Windsurf · Kiro · Goose · OpenClaw** | [See below](#more-agents) |
-| **Any MCP client** | `https://mcp.onarrival.com/mcp` with `Authorization: Bearer oa_agt_…` |
-
-**3. Ask for a trip.** That's it.
-
-<details>
-<summary><strong>Claude Code</strong></summary>
+**Claude Code.**
 
 ```
 /plugin marketplace add OnArrival/agent-plugins
@@ -144,224 +119,42 @@ export ONARRIVAL_CONNECTION=oa_agt_…
 
 Or from a terminal: `claude plugin marketplace add OnArrival/agent-plugins`, then `claude plugin install onarrival@onarrival`. The first time you use it, Claude Code asks you to sign in to OnArrival; you can also run `/mcp` and choose **onarrival**. No key is needed. Check the connection with `claude mcp list`. The plugin brings the MCP server and both skills.
 
-</details>
-
-<details>
-<summary><strong>Codex</strong> (CLI, IDE and app)</summary>
-
-```bash
-codex plugin marketplace add OnArrival/agent-plugins
-codex plugin add onarrival@onarrival
-```
-
-Codex sends `ONARRIVAL_CONNECTION` as a bearer token. `codex mcp list` shows the server.
-
-</details>
-
-<details>
-<summary><strong>Gemini CLI</strong></summary>
-
-```bash
-gemini extensions install https://github.com/OnArrival/agent-plugins
-```
-
-Gemini CLI reads `ONARRIVAL_CONNECTION` from your environment. Check the connection with `gemini mcp list`.
-
-</details>
-
-<details>
-<summary><strong>GitHub Copilot CLI</strong></summary>
-
-```bash
-copilot plugin marketplace add OnArrival/agent-plugins
-copilot plugin install onarrival@onarrival
-```
-
-Copilot CLI uses the same plugin as Claude Code and signs you in to OnArrival when you first use it. If your version can't sign in, add the server with the header shown under **Any MCP client** instead. `copilot mcp get onarrival` shows the server.
-
-</details>
-
-<details>
-<summary><strong>Hermes</strong></summary>
-
-```bash
-hermes mcp add onarrival --url https://mcp.onarrival.com/mcp --auth header
-hermes skills install OnArrival/agent-plugins/skills/onarrival-flights
-hermes skills install OnArrival/agent-plugins/skills/onarrival-hotels
-```
-
-When `hermes mcp add` asks for an API key, paste your connection key. Hermes keeps it in `~/.hermes/.env` and connects to list the tools. Start a new session to use them.
-
-</details>
-
-### Claude (web and desktop)
-
-In Claude, open **Customize → Connectors → Add custom connector**. Name it **OnArrival**, paste your personal MCP URL (`https://mcp.onarrival.com/u/oa_agt_…/mcp`) and choose no sign-in. Then turn the connector on in a chat. Results show as interactive cards.
-
-### ChatGPT
-
-Turn on developer mode (**Settings → Security and login → Developer mode**), then add a plugin with your personal MCP URL and no authentication. Developer mode depends on your ChatGPT plan. Results show as interactive cards.
-
-### More agents
-
-<details>
-<summary><strong>Grok</strong></summary>
-
-Grok takes OnArrival as a custom connector, on Grok's paid plans:
-
-1. Open [grok.com/connectors](https://grok.com/connectors) and choose **New Connector → Custom**.
-2. Paste `https://mcp.onarrival.com/mcp`.
-3. Sign in with OnArrival when Grok asks. Allow its sign-in pop-up if your browser blocks it.
-
-No key is needed. Then ask Grok for a trip.
-
-</details>
-
-<details>
-<summary><strong>Cursor</strong></summary>
-
-**As a plugin:** in the Cursor dashboard, go to **Plugins & MCPs → Team Marketplaces → Import from Repo** and paste `https://github.com/OnArrival/agent-plugins`. The plugin brings the server and both skills.
-
-**Just the server:** with `ONARRIVAL_CONNECTION` set, [add OnArrival to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=onarrival&config=eyJ1cmwiOiJodHRwczovL21jcC5vbmFycml2YWwuY29tL21jcCIsImhlYWRlcnMiOnsiQXV0aG9yaXphdGlvbiI6IkJlYXJlciAke2VudjpPTkFSUklWQUxfQ09OTkVDVElPTn0ifX0%3D), or add it to `~/.cursor/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "onarrival": {
-      "url": "https://mcp.onarrival.com/mcp",
-      "headers": { "Authorization": "Bearer ${env:ONARRIVAL_CONNECTION}" }
-    }
-  }
-}
-```
-
-</details>
-
-<details>
-<summary><strong>VS Code</strong> (GitHub Copilot)</summary>
-
-Add this to `.vscode/mcp.json` in a workspace, or to your user MCP configuration. VS Code asks for the key once and stores it securely.
-
-```json
-{
-  "inputs": [
-    { "type": "promptString", "id": "onarrival-connection", "description": "OnArrival connection key (oa_agt_…)", "password": true }
-  ],
-  "servers": {
-    "onarrival": {
-      "type": "http",
-      "url": "https://mcp.onarrival.com/mcp",
-      "headers": { "Authorization": "Bearer ${input:onarrival-connection}" }
-    }
-  }
-}
-```
-
-</details>
-
-<details>
-<summary><strong>Windsurf</strong></summary>
-
-Add this to your MCP config (`mcp_config.json`):
-
-```json
-{
-  "mcpServers": {
-    "onarrival": {
-      "serverUrl": "https://mcp.onarrival.com/mcp",
-      "headers": { "Authorization": "Bearer ${env:ONARRIVAL_CONNECTION}" }
-    }
-  }
-}
-```
-
-</details>
-
-<details>
-<summary><strong>Kiro</strong></summary>
-
-In Kiro's Powers panel, choose **Add Custom Power → Import power from GitHub** and enter `https://github.com/OnArrival/agent-plugins`. The OnArrival power is in `powers/onarrival`. Kiro reads `ONARRIVAL_CONNECTION` for the key.
-
-</details>
-
-<details>
-<summary><strong>Goose</strong></summary>
-
-Run `goose configure`, choose **Add Extension → Remote Extension (Streamable HTTP)**, name it `onarrival` and enter your personal MCP URL (`https://mcp.onarrival.com/u/oa_agt_…/mcp`). In Goose Desktop, add a custom extension of type Streamable HTTP with the same URL.
-
-</details>
-
-<details>
-<summary><strong>OpenClaw</strong></summary>
-
-Add a remote MCP server named `onarrival` that uses streamable HTTP, with your personal MCP URL (`https://mcp.onarrival.com/u/oa_agt_…/mcp`), which carries the key itself. Copy the `skills/` folders into your OpenClaw skills folder.
-
-</details>
-
-<details>
-<summary><strong>Skills for Amp, Antigravity, OpenCode and more</strong></summary>
-
-The two skills work in any agent that reads [Agent Skills](https://agentskills.io):
-
-```bash
-npx skills add OnArrival/agent-plugins -g
-```
-
-Then connect the MCP server in that agent.
-
-</details>
-
-<details>
-<summary><strong>Any other MCP client</strong></summary>
-
-Use streamable HTTP with either:
-
-- `https://mcp.onarrival.com/mcp` and the header `Authorization: Bearer oa_agt_…`, or
-- your personal URL, `https://mcp.onarrival.com/u/oa_agt_…/mcp`, for clients that can't send headers.
-
-</details>
+Then ask for a trip. That's it.
 
 ## Paying for a booking
 
 - **One link per booking.** It opens OnArrival's secure payment page, and it's also emailed to you.
 - **Pay on your phone.** Scan the QR code on the payment card.
-- **You pay, not your agent.** Your agent hands you the link; the payment itself happens on OnArrival's secure payment page.
-- **Fares are checked again** when your agent holds the booking.
+- **You pay, not Claude.** Claude hands you the link; the payment itself happens on OnArrival's secure payment page.
+- **Fares are checked again** when Claude holds the booking.
 
 ## Security and privacy
 
-- **One key per agent.** Each agent gets its own connection, so you can revoke one without touching the others. Revoking takes effect within a minute.
+- **One key per connection.** Each connection is its own, so you can revoke one without touching the others. Revoking takes effect within a minute.
 - **Keys are stored hashed.** OnArrival shows a connection link once and stores only a hash of it. Treat it like a password, and revoke it at [agents.onarrival.com](https://agents.onarrival.com) if it leaks.
-- **Agents never see card details.** Payment happens on OnArrival's secure payment page. Agents only ever get the payment link.
-- **Nothing is booked until it's paid,** so an agent can't spend money on its own.
+- **Claude never sees card details.** Payment happens on OnArrival's secure payment page. Claude only ever gets the payment link.
+- **Nothing is booked until it's paid,** so Claude can't spend money on its own.
 
 ## FAQ
 
 <details>
-<summary><strong>Which agents work best?</strong></summary>
-
-Agents that speak MCP (Claude, ChatGPT, Codex, Gemini, Copilot, Cursor, Grok, Hermes) use OnArrival's tools directly. Claude and ChatGPT also show interactive cards. Browser agents such as Muse and Instinct use OnArrival's agent-friendly website instead: create a connection for them at [agents.onarrival.com](https://agents.onarrival.com) and give them its website link.
-
-</details>
-
-<details>
 <summary><strong>Do I need a new account?</strong></summary>
 
-Sign up at [agents.onarrival.com](https://agents.onarrival.com) with Google or your email, and your OnArrival account is set up. Bookings made by your agents appear under **Bookings** at [agents.onarrival.com](https://agents.onarrival.com).
+Sign up at [agents.onarrival.com](https://agents.onarrival.com) with Google or your email, and your OnArrival account is set up. Bookings made through Claude appear under **Bookings** at [agents.onarrival.com](https://agents.onarrival.com).
 
 </details>
 
 <details>
-<summary><strong>What if my agent picks the wrong option?</strong></summary>
+<summary><strong>What if Claude picks the wrong option?</strong></summary>
 
-Nothing is booked until the payment link is paid, and the payment page shows the trip and the total first. Ask your agent to search again, or just don't pay the link.
+Nothing is booked until the payment link is paid, and the payment page shows the trip and the total first. Ask Claude to search again, or just don't pay the link.
 
 </details>
 
 <details>
-<summary><strong>How do I stop an agent?</strong></summary>
+<summary><strong>How do I stop Claude booking?</strong></summary>
 
-Revoke its connection at [agents.onarrival.com](https://agents.onarrival.com). It stops working within a minute, and your other agents keep working.
+Revoke its connection at [agents.onarrival.com](https://agents.onarrival.com). It stops working within a minute, and your other connections keep working.
 
 </details>
 
@@ -369,13 +162,10 @@ Revoke its connection at [agents.onarrival.com](https://agents.onarrival.com). I
 
 | Path | For |
 | --- | --- |
-| `skills/` | The flight and hotel skills ([Agent Skills](https://agentskills.io) format), shared by every platform |
-| `.claude-plugin/`, `.mcp.json` | Claude Code plugin and marketplace, also used by GitHub Copilot CLI and VS Code |
-| `.codex-plugin/`, `.agents/plugins/marketplace.json` | Codex plugin and marketplace |
-| `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension |
-| `.cursor-plugin/`, `mcp.json` | Cursor plugin |
-| `powers/onarrival/` | Kiro power (its `skills/` is a copy of the root `skills/`) |
-| `server.json` | Entry for the official MCP Registry |
+| `.claude-plugin/` | The plugin's manifest, its marketplace entry and its icon |
+| `.mcp.json` | OnArrival's MCP server, `https://mcp.onarrival.com/mcp`, with sign-in |
+| `skills/` | The flight and hotel skills ([Agent Skills](https://agentskills.io) format) |
+| `assets/` | The pictures in this README |
 
 Built on open standards: the [Model Context Protocol](https://modelcontextprotocol.io), [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) and [Agent Skills](https://agentskills.io).
 
