@@ -1,7 +1,19 @@
 {
   "mcpServers": {
     "onarrival": {
-      "url": "https://mcp.onarrival.com/mcp"
+      "url": "https://mcp.onarrival.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://agents.onarrival.com/oauth/authorize",
+            "tokenUrl": "https://agents.onarrival.com/oauth/token",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
     }
   }
 }
