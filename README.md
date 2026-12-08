@@ -1,4 +1,4 @@
-<!-- OnArrival Travel for Claude, plugin 1.1.1. This branch is generated from main by OnArrival's release tooling: change main, not this branch. -->
+<!-- OnArrival Travel for Claude, plugin 1.1.2. This branch is generated from main by OnArrival's release tooling: change main, not this branch. -->
 <h1 align="center">OnArrival Travel for Claude</h1>
 
 <p align="center">
