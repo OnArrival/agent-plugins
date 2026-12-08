@@ -45,12 +45,7 @@
     "brandColor": "#0A68DB",
     "brandColorDark": "#2CE6FF",
     "composerIcon": "./assets/icon.png",
-    "logo": "./assets/logo.png",
-    "screenshots": [
-      "./assets/flights.png",
-      "./assets/pay.png",
-      "./assets/booked.png"
-    ]
+    "logo": "./assets/logo.png"
   },
   "extensions": {
     "com.openai": {
