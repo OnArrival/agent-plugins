@@ -2,7 +2,7 @@
 
 ## Claude plugin 1.1.1
 
-- No script file in the repository, which is the Claude plugin's folder too: the plugin directory refused 1.1.0 with "Files outside the allowed list accepted only from Verified organizations" and "Plugin couldn't be read completely". 1.1.0 added `scripts/check.sh`, a shell script with variables and `python3` calls, which the directory's validator can't follow and holds for review; 1.0.1 had no script. The `check` workflow now runs the same two checks inline.
+- The plugin directory refused 1.1.0 with "Files outside the allowed list accepted only from Verified organizations" and "Plugin couldn't be read completely", and says no more. The repository is the Claude plugin's folder too. Against 1.0.1 (published), 1.1.0 added two kinds of file: a second shell script, `scripts/check.sh` (`openai/build.sh` was already in 1.0.1), and the `check` workflow that runs it, a `.yml` file. 1.1.1 removes `scripts/check.sh`, and the workflow runs the same two checks inline.
 - The plugin itself is 1.1.0's: the same skills, manifests and MCP connection.
 
 ## OpenAI plugin 1.0.5

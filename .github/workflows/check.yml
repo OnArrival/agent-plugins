@@ -5,8 +5,8 @@ on:
   push:
     branches: [main]
 
-# The checks inline: no script file in the repository, which is the Claude plugin's folder too (the plugin directory
-# holds a script it can't follow for review, and refused 1.1.0 for it).
+# The checks inline, with no script file of their own in the repository, which is the Claude plugin's folder too (the
+# plugin directory refused 1.1.0, the first version with this script; see CHANGELOG.md, Claude plugin 1.1.1).
 jobs:
   check:
     runs-on: ubuntu-latest
