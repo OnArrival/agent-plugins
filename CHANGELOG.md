@@ -1,5 +1,11 @@
 # Changelog
 
+## Claude plugin 1.1.3
+
+- Claude's plugin directory refused 1.1.2 on 10 Dec 2026 as needing a person's approval, the rule for a plugin that may send data elsewhere, fetch its instructions from a server or run a little-known package. It named no file. The one new finding against 1.0.1, which is published, isn't shown.
+- The Claude plugin's README no longer tells people to paste a personal MCP URL, with its key, into a custom connector with no sign-in. Claude's connector and the plugin both connect to OnArrival's own server at mcp.onarrival.com and sign in with OAuth.
+- The plugin itself is 1.1.2's: the same skills, manifest and MCP connection.
+
 ## Claude plugin 1.1.2
 
 - A new version number for Claude's plugin directory, with no change to the plugin: 1.1.1 is also the number of the scan the directory refused (836b0ce), and its approved build from the `claude` branch couldn't be published under it.
