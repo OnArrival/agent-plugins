@@ -1,4 +1,4 @@
-<!-- OnArrival Travel for Claude, plugin 1.1.2. This branch is generated from main by OnArrival's release tooling: change main, not this branch. -->
+<!-- OnArrival Travel for Claude, plugin 1.1.3. This branch is generated from main by OnArrival's release tooling: change main, not this branch. -->
 <h1 align="center">OnArrival Travel for Claude</h1>
 
 <p align="center">
@@ -103,8 +103,6 @@ In Claude's apps, results appear as native-looking cards right in the conversati
 ## Install
 
 **Claude (web and desktop).** Add OnArrival in Claude and sign in to OnArrival when asked. No key is needed.
-
-Or use a custom connector with your personal MCP URL: sign in at [agents.onarrival.com](https://agents.onarrival.com) and create a connection for Claude. In Claude, open **Customize → Connectors → Add custom connector**, name it **OnArrival**, paste your personal MCP URL (`https://mcp.onarrival.com/u/oa_agt_…/mcp`) and choose no sign-in. Then turn the connector on in a chat. Results show as interactive cards.
 
 **Claude Code.**
 
