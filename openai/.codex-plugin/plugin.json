@@ -1,6 +1,6 @@
 {
   "name": "onarrival",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Search, compare and book flights and hotels on your OnArrival account. Your agent holds the fare or room and gives you a payment link you pay on OnArrival's secure payment page. It can also find the cheapest day to fly, compare a flight's fares, put flights and a hotel together as one trip, cancel a paid flight booking once you've seen the refund and said yes, set price alerts on flights, and search corporate fares for work trips within India.",
   "author": {
     "name": "OnArrival",
@@ -103,7 +103,7 @@
         "commerce_description": "OnArrival holds a flight or hotel the person picks and returns a payment link. The person pays on OnArrival's secure payment page, a hosted checkout outside ChatGPT; the app never takes, stores or sees card details, and never pays on the person's behalf. Nothing is booked until the person pays."
       },
       "publication": {
-        "release_notes": "Reviewer sign-in: the test account signs in with its email and a password on OnArrival's sign-in page (\"Sign in with a password\"), with no emailed code, OTP or phone step. The listing now says exactly what OnArrival does in ChatGPT today. Flights: find the cheapest day, compare a flight's fares, hold one and pay by link, cancel a paid flight booking after you've seen the refund and said yes, and hear on WhatsApp when a fare drops. Hotels: find, compare and book stays with live prices. Flights and a hotel together as one trip, with the total. Government IDs are never collected in chat."
+        "release_notes": "Travellers' details, children's and infants' included, are added on OnArrival's site, on its Travellers page (agents.onarrival.com/app/travellers), not in ChatGPT. The app no longer offers traveller-create or traveller-update, never asks for or takes a child's or an infant's name or date of birth, and shows a saved child by name only; the booking card adds adults (13 or older) only, and a child or an infant is picked from the travellers saved on OnArrival. Reviewer sign-in: the test account signs in with its email and a password on OnArrival's sign-in page (\"Sign in with a password\"), with no emailed code, OTP or phone step. The listing now says exactly what OnArrival does in ChatGPT today. Flights: find the cheapest day, compare a flight's fares, hold one and pay by link, cancel a paid flight booking after you've seen the refund and said yes, and hear on WhatsApp when a fare drops. Hotels: find, compare and book stays with live prices. Flights and a hotel together as one trip, with the total. Government IDs are never collected in chat."
       }
     }
   }

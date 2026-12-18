@@ -1,5 +1,11 @@
 # Changelog
 
+## OpenAI plugin 1.0.6
+
+- OpenAI turned down 1.0.5 on 9 Dec 2026 under its guideline 4.2b–c: traveller-create and traveller-update asked for infants' names and dates of birth in ChatGPT.
+- In ChatGPT and Codex, travellers' details, children's and infants' included, are now added on OnArrival's Travellers page (agents.onarrival.com/app/travellers), not in the chat. The app no longer lists traveller-create or traveller-update, never asks for or takes a child's or an infant's name or date of birth, and shows a saved child by name only. The booking card adds adults (13 or older) only. This is OnArrival's server change (onarrival-flight-mcp), not a change in the plugin's files.
+- The release notes start with this. The listing, the test cases (5 positive, 3 negative, with dates relative to today, none adding or changing a traveller) and the assets are 1.0.5's.
+
 ## Claude plugin 1.1.3
 
 - Claude's plugin directory refused 1.1.2 on 10 Dec 2026 as needing a person's approval, the rule for a plugin that may send data elsewhere, fetch its instructions from a server or run a little-known package. It named no file. The one new finding against 1.0.1, which is published, isn't shown.
