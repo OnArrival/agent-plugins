@@ -23,7 +23,7 @@ Rows in a result are numbered (a return's way back lettered), so the user can pi
 
 ## Booking
 
-1. **Travellers ready first.** A held fare lasts only minutes, so have the travellers and the contact email and phone before holding. `traveller-list` shows the saved travellers. Ask before creating a new profile with `traveller-create`.
+1. **Travellers ready first.** A held fare lasts only minutes, so have the travellers and the contact email and phone before holding. Run `traveller-list` and let the user choose. If someone is missing, ask the user to add them on [OnArrival's Travellers page](https://agents.onarrival.com/app/travellers), then run `traveller-list` again. Never ask for a child's or infant's name or date of birth in chat.
 2. **Hold:** `flight-order-create` with the picked option.
 3. **Travellers and contact:** `flight-order-travellers-update`, with the contact email and phone in the same call.
 4. **Seats, meals and bags, if the user wants them:** `flight-ancillaries-get`, then `flight-ancillaries-update`. Some flights have none to add here, and the result says so.

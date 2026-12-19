@@ -1,5 +1,10 @@
 # Changelog
 
+## GitHub plugins · Claude Code 1.1.4 and Codex, Cursor, Gemini and Kiro 1.1.1
+
+- For flights and hotels, choose saved travellers from the list. Add a missing profile on [OnArrival's Travellers page](https://agents.onarrival.com/app/travellers), then refresh the list. The skills use this flow even on hosts that also offer profile creation.
+- The skills keep children's and infants' names and dates of birth out of chat. The OpenAI submission and Claude directory branch are unchanged.
+
 ## OpenAI plugin 1.0.6
 
 - OpenAI turned down 1.0.5 on 9 Dec 2026 under its guideline 4.2b–c: traveller-create and traveller-update asked for infants' names and dates of birth in ChatGPT.
