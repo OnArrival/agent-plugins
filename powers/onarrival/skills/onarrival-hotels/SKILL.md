@@ -21,7 +21,9 @@ The OnArrival tools work on the user's own OnArrival account. You find and hold 
 ## Booking
 
 1. **Hold:** `hotel-order-create` once the user has picked the room and rate.
-2. **Guests:** `traveller-list` shows the saved travellers. Ask before creating a profile with `traveller-create`. The held order says whether the guests need a PAN or a passport. A stay abroad that needs a PAN takes it from the guest's saved profile, added in the OnArrival app or website, never in chat; the result says when one is missing. Then `hotel-order-add-travellers`, with the contact email and phone.
+2. **Guests.** Run `traveller-list` and let the user choose. If someone is missing, ask the user to add them on [OnArrival's Travellers page](https://agents.onarrival.com/app/travellers), then run `traveller-list` again. Never ask for a child's or infant's name or date of birth in chat.
+   - Check the held order for PAN or passport requirements. If a stay abroad requires a PAN and the result says it's missing, ask the guest to add it to their saved profile on the OnArrival app or website. Never collect it in chat.
+   - Call `hotel-order-add-travellers` with the contact email and phone.
 3. **Payment link:** `order-payment-initialize`, only when the user asks to pay. It emails them the link, and they pay on OnArrival's secure payment page. Never pay it yourself.
 4. **After paying:** `hotel-booking-details` has the booking's confirmation.
 
