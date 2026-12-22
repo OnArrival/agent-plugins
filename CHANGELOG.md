@@ -1,5 +1,11 @@
 # Changelog
 
+## GitHub plugins · Claude Code 1.1.5 and Codex, Cursor, Gemini and Kiro 1.1.2
+
+- Compare return flights and a stay using the tools available on the current connection. Show known costs, unresolved charges and cancellation terms. Use separate searches where needed.
+- Saved itineraries and checkout previews create no bookings. Confirm each order separately and check the booking after uncertain changes. Cards have text alternatives.
+- Keep the current MCP connection and sign-in settings. Directory releases are separate.
+
 ## GitHub plugins · Claude Code 1.1.4 and Codex, Cursor, Gemini and Kiro 1.1.1
 
 - For flights and hotels, choose saved travellers from the list. Add a missing profile on [OnArrival's Travellers page](https://agents.onarrival.com/app/travellers), then refresh the list. The skills use this flow even on hosts that also offer profile creation.
