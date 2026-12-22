@@ -14,7 +14,9 @@ The plugin uses OAuth and the hosted Streamable HTTP MCP endpoint at `https://mc
 
 - Compare nonstop flights from Bengaluru to Delhi next Friday for two adults. Which fare includes a checked bag?
 - Find a room for two near Jaipur City Palace for two nights from next Friday. Show the total and the free cancellation deadline.
-- Add up the flight and hotel prices for our trip. Do not place a hold.
+- Compare a return flight from Bengaluru to Jaipur and a refundable room for two adults for two nights from next Friday. Show extra fees. Please don’t hold anything.
+
+Where available, ask for a ranked shortlist and a fresh price check. A saved itinerary is an estimate. Each order needs its own confirmation.
 
 ## Booking and payment
 
