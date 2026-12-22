@@ -13,11 +13,11 @@
   <a href="https://modelcontextprotocol.io"><img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-streamable%20HTTP-6B4BFF?style=flat-square"></a>
   <a href="https://github.com/modelcontextprotocol/ext-apps"><img alt="MCP Apps" src="https://img.shields.io/badge/MCP%20Apps-interactive%20cards-FF3D8B?style=flat-square"></a>
   <a href="https://agentskills.io"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent%20Skills-flights%20%2B%20hotels-FF6A2B?style=flat-square"></a>
-  <a href="https://agents.onarrival.com"><img alt="Open sign-up" src="https://img.shields.io/badge/sign--up-open-FFD23F?style=flat-square"></a>
+  <a href="https://agents.onarrival.com/waitlist">Request an invitation</a>
 </p>
 
 <p align="center">
-  <a href="https://agents.onarrival.com"><strong>Sign up</strong></a> ·
+  <a href="https://agents.onarrival.com"><strong>Sign in</strong></a> ·
   <a href="#install">Install</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#interactive-cards">Interactive cards</a> ·
@@ -26,7 +26,7 @@
 </p>
 
 > [!NOTE]
-> **Sign up free at [agents.onarrival.com](https://agents.onarrival.com)**, then connect your agents. In ChatGPT and Claude you can also just add the OnArrival app and sign in when asked.
+> Use your [OnArrival account](https://agents.onarrival.com) to sign in. New travellers can [request an invitation](https://agents.onarrival.com/waitlist).
 
 ## Just ask
 
@@ -62,6 +62,12 @@ Your agent does the searching and the forms. You stay in control of the money: *
 | **Price alerts** | Watch a route and date, and hear on WhatsApp when the fare drops | |
 | **Corporate fares** | For work trips within India | |
 
+## Compare a return flight and a stay
+
+> “Compare Bengaluru to Jaipur returns with a refundable room near City Palace for two adults for two nights from next Friday. Show the total and what we’d pay at the hotel. Don’t hold anything.”
+
+On supported connections, ask for a shortlist ranked by price, flight time or flexible cancellation. Other connections can search separately and combine your choices. Check which charges are included and ask for a fresh quote before booking. A saved itinerary or preview holds nothing. Flights and hotels have separate orders and payment links.
+
 ## How it works
 
 ```mermaid
@@ -74,7 +80,7 @@ sequenceDiagram
     Agent->>OA: Search live fares
     OA-->>Agent: Options
     Agent-->>You: The best matches
-    You->>Agent: "The 7:00 IndiGo"
+    You->>Agent: "Hold the 7:00 IndiGo at that fare and send a payment link"
     Agent->>OA: Hold the fare, add travellers
     OA-->>Agent: Payment link
     Agent-->>You: Pay ₹10,468 (link and QR code)
@@ -83,8 +89,8 @@ sequenceDiagram
 ```
 
 1. **Your agent searches** OnArrival's live inventory and shows you the best options.
-2. **You choose.** Your agent holds the fare and adds travellers from your saved profiles, asking before it creates anyone new.
-3. **You get one payment link.** It also goes to your email. You pay on OnArrival's secure payment page; your agent never pays or sees card details.
+2. **You choose.** Your agent holds the fare with your approval. Choose saved travellers or [add a profile on OnArrival](https://agents.onarrival.com/app/travellers).
+3. **Request a payment link.** It also goes to your email. You pay on OnArrival's secure payment page; your agent never pays or sees card details.
 4. **It's confirmed.** Your agent follows the booking to confirmation and hands you the PNR and e-ticket, or the hotel's confirmation.
 
 ## Interactive cards
@@ -97,7 +103,7 @@ In apps that render [MCP Apps](https://github.com/modelcontextprotocol/ext-apps)
     <td width="48%" valign="top"><img src="assets/pay.png" alt="Payment card with the total, a QR code, copy, WhatsApp and email sharing, and a Pay button"></td>
   </tr>
   <tr>
-    <td valign="top"><strong>Compare and choose.</strong> Swipe through options, or open full screen to sort by price, speed or time and filter by stops. Choosing an option books it right there: the card holds the fare, adds your saved travellers and gives you the payment link.</td>
+    <td valign="top"><strong>Compare and choose.</strong> Swipe through options, or open full screen to sort by price, speed or time and filter by stops. Review the fare and your saved travellers before you request a hold and payment link.</td>
     <td valign="top"><strong>Pay.</strong> Pay in one tap, or scan the QR code to pay on your phone. The card follows the payment live.</td>
   </tr>
   <tr>
@@ -196,11 +202,11 @@ When `hermes mcp add` asks for an API key, paste your connection key. Hermes kee
 
 ### Claude (web and desktop)
 
-In Claude, open **Customize → Connectors → Add custom connector**. Name it **OnArrival**, paste your personal MCP URL (`https://mcp.onarrival.com/u/oa_agt_…/mcp`) and choose no sign-in. Then turn the connector on in a chat. Results show as interactive cards.
+Add the [OnArrival connector](https://claude.ai/plugins/id/plugin_018ZKFamctfWSwd3afsoSeTf) and sign in to OnArrival when prompted.
 
 ### ChatGPT
 
-Turn on developer mode (**Settings → Security and login → Developer mode**), then add a plugin with your personal MCP URL and no authentication. Developer mode depends on your ChatGPT plan. Results show as interactive cards.
+Add [OnArrival in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abf855391fc8191af6c09fb5389bca1) and sign in to OnArrival. The published app uses your saved traveller profiles.
 
 ### More agents
 
@@ -347,7 +353,7 @@ Agents that speak MCP (Claude, ChatGPT, Codex, Gemini, Copilot, Cursor, Grok, He
 <details>
 <summary><strong>Do I need a new account?</strong></summary>
 
-Sign up at [agents.onarrival.com](https://agents.onarrival.com) with Google or your email, and your OnArrival account is set up. Bookings made by your agents appear under **Bookings** at [agents.onarrival.com](https://agents.onarrival.com).
+Sign in with your existing OnArrival account or [request an invitation](https://agents.onarrival.com/waitlist). Bookings made by your agents appear under **Bookings** at [agents.onarrival.com](https://agents.onarrival.com).
 
 </details>
 
@@ -381,4 +387,4 @@ Built on open standards: the [Model Context Protocol](https://modelcontextprotoc
 
 ## Help
 
-See your bookings, manage your connections or contact support at [agents.onarrival.com](https://agents.onarrival.com). New here? [Sign up](https://agents.onarrival.com).
+See your bookings, manage your connections or contact support at [agents.onarrival.com](https://agents.onarrival.com). New here? [Request an invitation](https://agents.onarrival.com/waitlist).
