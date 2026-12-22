@@ -3,12 +3,12 @@
   "name": "onarrival",
   "displayName": "OnArrival Travel",
   "description": "Compare live flights and hotels, check baggage and cancellation terms, and book through OnArrival with a secure payment link. Requires an invited OnArrival account.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Compare nonstop Bengaluru to Delhi flights next Friday for two adults. Show total fares in INR and checked baggage.",
     "Find a refundable room for two adults near Jaipur City Palace for two nights starting next Friday. Show the full stay price.",
-    "Which day next week is cheapest for one adult to fly from Mumbai to Chennai?"
+    "Compare a return flight from Bengaluru to Jaipur and a refundable room for two adults for two nights from next Friday. Show extra fees. Please don’t hold anything."
   ],
   "author": {"name": "OnArrival", "url": "https://www.onarrival.com"},
   "homepage": "https://agents.onarrival.com",
