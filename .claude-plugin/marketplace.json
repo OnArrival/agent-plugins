@@ -6,7 +6,7 @@
     {
       "name": "onarrival",
       "source": "./",
-      "description": "Book flights and hotels on your OnArrival account: a payment link, trip plans, flight cancellations, fare alerts and corporate fares."
+      "description": "Search and compare flights and hotels. On your OnArrival account, Claude can create, edit or delete saved traveller profiles, hold flights and rooms, add travellers and extras, release unpaid holds and cancel eligible bookings after you confirm the refund quote. It can send support requests, manage WhatsApp alerts and ask OnArrival to email you a payment link. You pay on OnArrival’s secure page. Claude cannot pay for you."
     }
   ]
 }

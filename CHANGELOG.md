@@ -1,5 +1,10 @@
 # Changelog
 
+## Claude Code 1.1.6
+
+- Explain what Claude can do on your OnArrival account before you install the plugin. This includes deleting saved travellers, sending support requests, managing alerts, releasing holds, cancelling bookings and requesting payment links. You complete payment yourself.
+- The connection, permissions and tools are unchanged.
+
 ## GitHub plugins · Claude Code 1.1.5 and Codex, Cursor, Gemini and Kiro 1.1.2
 
 - Compare return flights and a stay using the tools available on the current connection. Show known costs, unresolved charges and cancellation terms. Use separate searches where needed.

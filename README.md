@@ -28,6 +28,16 @@
 > [!NOTE]
 > Use your [OnArrival account](https://agents.onarrival.com) to sign in. New travellers can [request an invitation](https://agents.onarrival.com/waitlist).
 
+## What Claude can do on your behalf
+
+When you connect your OnArrival account, Claude can search flights and hotels, read your bookings and use your saved travellers. Depending on the tools available on your connection, it can also take these actions.
+
+- **Manage travellers.** Claude can create, edit or delete saved traveller profiles. Changes apply to your OnArrival account. Adding a contact to a booking can also save their phone number and email to their profile.
+- **Hold a flight or room.** Claude can add travellers and contact details, choose seats, meals and bags, and request a payment link. OnArrival emails you the link. You pay on OnArrival’s secure page. Claude cannot pay for you.
+- **Release a hold or cancel a booking.** Releasing an unpaid hold disables its payment link. For an eligible paid booking, Claude can cancel after showing you the refund amount and getting your confirmation.
+- **Send a support request.** Claude can send booking details and your request to OnArrival support. Support replies by email. A request for a change leaves the booking as it is until support confirms the change.
+- **Manage WhatsApp alerts.** Claude can start or stop flight and hotel price alerts and request a flight landing alert. OnArrival sends the messages to you on WhatsApp with your consent.
+
 ## Just ask
 
 > *"Find me a morning flight from Bengaluru to Delhi on 12 October for two adults, non-stop, under ₹6,000."*
