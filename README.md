@@ -1,4 +1,4 @@
-<!-- OnArrival Travel for Claude, plugin 1.1.3. This branch is generated from main by OnArrival's release tooling: change main, not this branch. -->
+<!-- OnArrival Travel for Claude, plugin 1.1.6. This branch is generated from main by OnArrival's release tooling: change main, not this branch. -->
 <h1 align="center">OnArrival Travel for Claude</h1>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://agents.onarrival.com"><strong>Sign up</strong></a> ·
+  <a href="https://agents.onarrival.com"><strong>Sign in</strong></a> ·
   <a href="#install">Install</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#interactive-cards">Interactive cards</a> ·
@@ -16,7 +16,17 @@
 </p>
 
 > [!NOTE]
-> **Sign up free at [agents.onarrival.com](https://agents.onarrival.com)**, or just add OnArrival in Claude and sign in when asked.
+> Use your [OnArrival account](https://agents.onarrival.com) to sign in. New travellers can [request an invitation](https://agents.onarrival.com/waitlist).
+
+## What Claude can do on your behalf
+
+When you connect your OnArrival account, Claude can search flights and hotels, read your bookings and use your saved travellers. Depending on the tools available on your connection, it can also take these actions.
+
+- **Manage travellers.** Claude can create, edit or delete saved traveller profiles. Changes apply to your OnArrival account. Adding a contact to a booking can also save their phone number and email to their profile.
+- **Hold a flight or room.** Claude can add travellers and contact details, choose seats, meals and bags, and request a payment link. OnArrival emails you the link. You pay on OnArrival’s secure page. Claude cannot pay for you.
+- **Release a hold or cancel a booking.** Releasing an unpaid hold disables its payment link. For an eligible paid booking, Claude can cancel after showing you the refund amount and getting your confirmation.
+- **Send a support request.** Claude can send booking details and your request to OnArrival support. Support replies by email. A request for a change leaves the booking as it is until support confirms the change.
+- **Manage WhatsApp alerts.** Claude can start or stop flight and hotel price alerts and request a flight landing alert. OnArrival sends the messages to you on WhatsApp with your consent.
 
 ## Just ask
 
@@ -52,6 +62,12 @@ Claude does the searching and the forms. You stay in control of the money: **not
 | **Price alerts** | Watch a route and date, and hear on WhatsApp when the fare drops | |
 | **Corporate fares** | For work trips within India | |
 
+## Compare a return flight and a stay
+
+> “Compare Bengaluru to Jaipur returns with a refundable room near City Palace for two adults for two nights from next Friday. Show the total and what we’d pay at the hotel. Don’t hold anything.”
+
+On supported connections, ask for a shortlist ranked by price, flight time or flexible cancellation. Other connections can search separately and combine your choices. Check which charges are included and ask for a fresh quote before booking. A saved itinerary or preview holds nothing. Flights and hotels have separate orders and payment links.
+
 ## How it works
 
 ```mermaid
@@ -64,7 +80,7 @@ sequenceDiagram
     Claude->>OA: Search live fares
     OA-->>Claude: Options
     Claude-->>You: The best matches
-    You->>Claude: "The 7:00 IndiGo"
+    You->>Claude: "Hold the 7:00 IndiGo at that fare and send a payment link"
     Claude->>OA: Hold the fare, add travellers
     OA-->>Claude: Payment link
     Claude-->>You: Pay ₹10,468 (link and QR code)
@@ -73,8 +89,8 @@ sequenceDiagram
 ```
 
 1. **Claude searches** OnArrival's live inventory and shows you the best options.
-2. **You choose.** Claude holds the fare and adds travellers from your saved profiles, asking before it creates anyone new.
-3. **You get one payment link.** It also goes to your email. You pay on OnArrival's secure payment page; Claude never pays or sees card details.
+2. **You choose.** Claude holds the fare with your approval. Choose saved travellers or [add a profile on OnArrival](https://agents.onarrival.com/app/travellers).
+3. **Request a payment link.** It also goes to your email. You pay on OnArrival's secure payment page; Claude never pays or sees card details.
 4. **It's confirmed.** Claude follows the booking to confirmation and hands you the PNR and e-ticket, or the hotel's confirmation.
 
 ## Interactive cards
@@ -87,7 +103,7 @@ In Claude's apps, results appear as native-looking cards right in the conversati
     <td width="48%" valign="top"><img src="assets/pay.png" alt="Payment card with the total, a QR code, copy, WhatsApp and email sharing, and a Pay button"></td>
   </tr>
   <tr>
-    <td valign="top"><strong>Compare and choose.</strong> Swipe through options, or open full screen to sort by price, speed or time and filter by stops. Choosing an option books it right there: the card holds the fare, adds your saved travellers and gives you the payment link.</td>
+    <td valign="top"><strong>Compare and choose.</strong> Swipe through options, or open full screen to sort by price, speed or time and filter by stops. Review the fare and your saved travellers before you request a hold and payment link.</td>
     <td valign="top"><strong>Pay.</strong> Pay in one tap, or scan the QR code to pay on your phone. The card follows the payment live.</td>
   </tr>
   <tr>
@@ -134,7 +150,7 @@ Then ask for a trip. That's it.
 <details>
 <summary><strong>Do I need a new account?</strong></summary>
 
-Sign up at [agents.onarrival.com](https://agents.onarrival.com) with Google or your email, and your OnArrival account is set up. Bookings made through Claude appear under **Bookings** at [agents.onarrival.com](https://agents.onarrival.com).
+Sign in with your existing OnArrival account or [request an invitation](https://agents.onarrival.com/waitlist). Bookings made through Claude appear under **Bookings** at [agents.onarrival.com](https://agents.onarrival.com).
 
 </details>
 
@@ -165,4 +181,4 @@ Built on open standards: the [Model Context Protocol](https://modelcontextprotoc
 
 ## Help
 
-See your bookings, manage your connections or contact support at [agents.onarrival.com](https://agents.onarrival.com). New here? [Sign up](https://agents.onarrival.com).
+See your bookings, manage your connections or contact support at [agents.onarrival.com](https://agents.onarrival.com). New here? [Request an invitation](https://agents.onarrival.com/waitlist).
